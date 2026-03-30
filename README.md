@@ -134,6 +134,50 @@ cp config.example.json config.json
 | [mcporter](http://mcporter.dev) | MCP 服务器管理 CLI | `npm i -g mcporter` |
 | [skill-creator](https://docs.anthropic.com/en/docs/claude-code/skills) | Skill 创建器（创建、测试、优化 skills） | Claude Code 内置，`/skill-creator` 触发 |
 
+---
+
+## 福利包
+
+一些与 AI Agent / Claude Code 生态相关的优质开源项目和研究资料。
+
+### 实用工具
+
+| 项目 | 描述 |
+|------|------|
+| [cloud-document-converter](https://github.com/whale4113/cloud-document-converter) | 下载任意飞书文档（文本、图片、视频） |
+| [FastCode](https://github.com/HKUDS/FastCode) | 快速了解任意代码仓库，AI 驱动的代码理解工具 |
+| [CLI-Anything](https://github.com/HKUDS/CLI-Anything) | 将开源项目转化为 Agent 可调用的 CLI 工具（[文档](https://hkuds.github.io/CLI-Anything/)） |
+
+### 指纹浏览器
+
+| 项目 | 描述 |
+|------|------|
+| [fingerprint-chromium](https://github.com/adryfish/fingerprint-chromium) | 基于 Ungoogled Chromium 的指纹浏览器（本仓库 skill 的底层依赖） |
+| [steel-browser](https://github.com/steel-dev/steel-browser) | 开源远程浏览器自动化，内置反检测和 Cloudflare 绕过 |
+
+### 观测层 & 前端
+
+| 项目 | 描述 |
+|------|------|
+| [OpenClaw-bot-review](https://github.com/xmanrui/OpenClaw-bot-review) | OpenClaw 前端面板，可视化查看 Agent 运行状态 |
+| [mission-control](https://github.com/crshdn/mission-control) | 任务看板，追踪和管理 Agent 任务进度 |
+
+### 多 Agent 协作
+
+| 项目 | 描述 |
+|------|------|
+| [paperclip](https://github.com/paperclipai/paperclip) | 更接近 Agent Team 理念的产品，多 Agent 协作框架 |
+| [AionUi](https://github.com/iOfficeAI/AionUi) | 开源多 Agent 协作平台 |
+
+### AI Agent 基础设施（论文）
+
+| 论文 | 描述 |
+|------|------|
+| [Graph Memory Index](https://arxiv.org/abs/2602.16891) | 用图结构组织 Agent 记忆的图内存索引方案 |
+| [Agent Architecture](https://arxiv.org/abs/2602.20478) | Agent 架构三大组件研究（[代码](https://github.com/arisvas4)） |
+
+---
+
 ## License
 
 MIT

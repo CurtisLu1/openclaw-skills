@@ -1,0 +1,20 @@
+{
+  "serper": {
+    "api_key": "YOUR_SERPER_API_KEY"
+  },
+  "tavily": {
+    "api_key": "YOUR_TAVILY_API_KEY"
+  },
+  "exa": {
+    "api_key": "YOUR_EXA_API_KEY"
+  },
+  "grok": {
+    "base_url": "YOUR_GROK_BASE_URL",
+    "model": "grok-4.20-beta"
+  },
+  "auto_routing": {
+    "enabled": true,
+    "fallback_provider": "serper",
+    "confidence_threshold": 0.4
+  }
+}
